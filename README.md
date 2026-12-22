@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Harshita! 👋
 
-<!--
-**harshitak-777/harshitak-777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Computer Science Student
 
-Here are some ideas to get you started:
+I'm an undergraduate student exploring the world of technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🌱 Currently learning programming and core computer science concepts.
+- 💻 Interested in Software Development, AI/ML and Cybersecurity.
+- 🔍 Enjoy exploring new technologies and solving problems.
+- 🚀 Working on academic and personal projects.
+
+### Technical Skills
+- **Languages:** C, Python, Java, 
+- **Database:** SQL
+- **Tools:** Git, GitHub, VS Code
+
+### Connect With Me
+- LinkedIn: www.linkedin.com/in/harshita-khandelwal2006
+- GitHub: 
+:::
